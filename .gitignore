@@ -1,0 +1,24 @@
+# Local credentials and diagnostics
+profile.dat
+*.dat
+*.tmp
+*.log
+*.har
+*.pcap*
+.env
+.env.*
+*.user
+*.suo
+
+# Builds, archives and IDE files
+*.exe
+*.pdb
+*.dll
+*.zip
+bin/
+obj/
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
